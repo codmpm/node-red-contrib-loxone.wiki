@@ -1,4 +1,3 @@
-# Grundinstallation Raspberry Pi, node-red mit nodes für Anfänger
 
 * [Einleitung](#einleitung)
 * [Installation](#installation)
