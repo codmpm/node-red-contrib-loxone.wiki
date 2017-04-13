@@ -1,5 +1,6 @@
-# Installation node-red/node-red-dashboard/node-red-contrib-loxone auf RaspberryPi
+# Grundinstallation Raspberry Pi, node-red mit nodes für Anfänger
 
+* [Einleitung](#einleitung)
 * [Installation](#installation)
 * [Erster Start](#erster-start)
 * [Zugriff auf den Pi](#zugriff-auf-den-pi)
@@ -18,6 +19,7 @@
 
 ---
 
+## Einleitung
 Das vermehrt die Frage aufkam, wie man denn mit node-red starten kann, versuche ich mal den 
 üblichen weg - die Installation auf einem Raspberry Pi - zu erklären. Die Wahl fiel auf den
  Raspberry Pi 3B, weil dort für unter 1 Watt genug Leistung und Schnittstellen zur Verfügung 
