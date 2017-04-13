@@ -12,7 +12,7 @@ stelle ich gerne eine Liste mit Artikelnummern zur Verfügung.
 
 Ich empfehle aber auf jeden Fall ein 2A-Netzteil und eine Marken-Micro SD (Class 10, 8GB). 
 
-![Raspberry Pi 3 B Bundle](https://raw.githubusercontent.com/codmpm/node-red-contrib-loxone/master/tutorial-german/rpi3_bundle.jpg)
+![Raspberry Pi 3 B Bundle](https://raw.githubusercontent.com/codmpm/node-red-contrib-loxone/master/wiki-images/rpi3_bundle.jpg)
 
 _Im Bild das offizielle Case, Raspberry Pi 3, MicroSD-Karte und -Leser (oben rechts) sowie 
 GooBay 5V/2A Netzteil._
@@ -35,7 +35,7 @@ dem Entpacken erhaltet ihr eine `img`-Datei.
 Startet nun Etcher und wählt als "Laufwerk" euren SD-Kartenleser mit eingesteckter SD-Karte (mind. 4GB), 
 sowie `<datum>-raspbian-jessie-lite.img` als "Image":
 
-![Etcher Raspbian](https://raw.githubusercontent.com/codmpm/node-red-contrib-loxone/master/tutorial-german/etcher-raspbian-install.png)
+![Etcher Raspbian](https://raw.githubusercontent.com/codmpm/node-red-contrib-loxone/master/wiki-images/etcher-raspbian-install.png)
 
 Nach einem beherzten Klick auf `Flash` könnt ihr euch erst mal ein erfrischendes Kaltgetränk 
 oder einen Kaffe genehmigen ;-) Nach ein paar Minuten ist das Image dann schon auf der SD-Karte 
@@ -72,7 +72,7 @@ sich damit automatisch mit einer IP-Adresse versorgt.
 Üblicherweise kann man die IP, die dem Pi zugeordnet wurde, im Interface des Router einsehen. 
 Auf einer Fritz!Box beispielsweise geht das unter `Heimnetz -> Heimnetzübersicht -> Netzwerkverbindungen`:
 
-![FritzBox IP](https://raw.githubusercontent.com/codmpm/node-red-contrib-loxone/master/tutorial-german/fritz-rpi-ip.png)
+![FritzBox IP](https://raw.githubusercontent.com/codmpm/node-red-contrib-loxone/master/wiki-images/fritz-rpi-ip.png)
 
 _Bitte nicht irritieren lassen: Der Pi hat nur ein 100MBit/s Interface, ist in meinem Netz aber über 
 einen Switch angeschlossen, der der Fritzbox gegenüber Gigabit hat._
@@ -91,10 +91,10 @@ Wie bekommt man nun also Zugang über SSH auf den Pi?
   verwenden. Für jeden anderen SSH-Client (SecureCRT, KiTTY, etc.) sind die Schritte analog auszuführen.
   
   Startet also PuTTY und gebt den Hostnamen oder die IP ein und wählt `SSH` (Standard):
-  ![PuTTY Connection](https://raw.githubusercontent.com/codmpm/node-red-contrib-loxone/master/tutorial-german/putty-host.png)
+  ![PuTTY Connection](https://raw.githubusercontent.com/codmpm/node-red-contrib-loxone/master/wiki-images/putty-host.png)
 
   Beim ersten Verbinden werdet ihr mit einer Warnung begrüßt:
-  ![PuTTY Host Key](https://raw.githubusercontent.com/codmpm/node-red-contrib-loxone/master/tutorial-german/putty-host-key.png)
+  ![PuTTY Host Key](https://raw.githubusercontent.com/codmpm/node-red-contrib-loxone/master/wiki-images/putty-host-key.png)
   
   Diese Meldung ist völlig normal. SSH arbeitet mit sogenannten Host-Keys, wovon jeder SSH-Host einen 
   zufällig bei der Installation des SSH-Servers generierten besitzt. Bestätigt den für euch 
@@ -109,7 +109,7 @@ Wie bekommt man nun also Zugang über SSH auf den Pi?
   
   Ihr seid auf der Shell:
   
-  ![PuTTY Pi Shell](https://raw.githubusercontent.com/codmpm/node-red-contrib-loxone/master/tutorial-german/putty-first-connect.png)
+  ![PuTTY Pi Shell](https://raw.githubusercontent.com/codmpm/node-red-contrib-loxone/master/wiki-images/putty-first-connect.png)
 
 ### OSX / Linux
   Öffnet ein Terminal und gebt `ssh pi@<host/ip>` in die Konsole ein. Danach müsst ihr nur noch den 
@@ -121,7 +121,7 @@ Wie bekommt man nun also Zugang über SSH auf den Pi?
   Bei der Erstinstallation ist der Benutzer `pi` und das Passwort lautet `raspberry`.
   
   Ihr seid auf der Shell:
-  ![Terminal Pi Shell](https://raw.githubusercontent.com/codmpm/node-red-contrib-loxone/master/tutorial-german/terminal-first-connect.png)
+  ![Terminal Pi Shell](https://raw.githubusercontent.com/codmpm/node-red-contrib-loxone/master/wiki-images/terminal-first-connect.png)
   
 ## Erste Schritte
 Zuerst solltet ihr euren Pi mal auf den aktuellen Stand bringen!
@@ -161,7 +161,7 @@ Raspbian bringt eine leicht bedienbare Konfiguration mit - genannt `raspi-config
 
 Startet diese mit `sudo raspi-config` und ihr werdet mit folgendem Fenster begrüßt:
  
-![raspi-config](https://raw.githubusercontent.com/codmpm/node-red-contrib-loxone/master/tutorial-german/raspi-config.png) 
+![raspi-config](https://raw.githubusercontent.com/codmpm/node-red-contrib-loxone/master/wiki-images/raspi-config.png) 
 
 Das Programm lässt sich mit den Pfeiltasten, Enter, ESC und TAB bedienen. Wählt zuerst 
 `Change User Password` und gebt eurem Benutzer `pi` ein vernünftiges Passwort. 
@@ -201,7 +201,7 @@ _(In PuTTY müsst ihr mit `SHIFT-EINFG` einfügen, da `STRG-V` nicht funktionier
 Das Script erklärt euch kurz was nun passieren wird, was ihr natürlich mit `y` bestätigen müsst.
 Danach startet auch bereits die automatische Aktualisierung und Installation von node-red.
 
-![node-red Installation](https://raw.githubusercontent.com/codmpm/node-red-contrib-loxone/master/tutorial-german/node-red-install.png)
+![node-red Installation](https://raw.githubusercontent.com/codmpm/node-red-contrib-loxone/master/wiki-images/node-red-install.png)
 
 __Hinweis:__ Nicht einfach irgendwelche Shellkommandos, die Ihr im Internet gefunden habt
 ausführen. Wie hier wird oft ein externes Script nachgeladen, was in diesem Moment genau genommen
@@ -210,14 +210,14 @@ alles mit eurem System anstellen kann.
 Nach einiger Zeit, abhängig davon ob ihr einen Pi 1, 2 oder 3 verwendet, ist die Installation 
 abgeschlossen:
 
-![node-red Installation Ende](https://raw.githubusercontent.com/codmpm/node-red-contrib-loxone/master/tutorial-german/node-red-install-finish.png)
+![node-red Installation Ende](https://raw.githubusercontent.com/codmpm/node-red-contrib-loxone/master/wiki-images/node-red-install-finish.png)
 
 Um Node-Red zu starten, gebt nun einfach `node-red-start` ein. Damit wird node-red 
 gestartet und ist ab diesem Zeitpunkt unter `https://<ip/host>:1880` erreichbar.
 
 Also Beispielsweise unter `http://raspberrypi.fritz.box:1880`.
 
-![node-red webinterface](https://raw.githubusercontent.com/codmpm/node-red-contrib-loxone/master/tutorial-german/node-red-webif-fresh.png)
+![node-red webinterface](https://raw.githubusercontent.com/codmpm/node-red-contrib-loxone/master/wiki-images/node-red-webif-fresh.png)
 
 Um Node-Red zu stoppen, drückt einfach `STRG-C` und der Prozess wird beendet.
 
@@ -238,12 +238,12 @@ das Ganze mit `sudo service nodered start` starten.
 ## Installation von Nodes
 Am einfachsten geschieht dies über den Palette Manager von Node-Red:
 
-![node-red palette manager](https://raw.githubusercontent.com/codmpm/node-red-contrib-loxone/master/tutorial-german/node-red-manage-palette.png)
+![node-red palette manager](https://raw.githubusercontent.com/codmpm/node-red-contrib-loxone/master/wiki-images/node-red-manage-palette.png)
 
 Dort sieht man die bereits installierten Nodes und kann unter `Install` nach Nodes, 
 die man installieren möchte, suchen.
 
-![node-red palette manager search](https://raw.githubusercontent.com/codmpm/node-red-contrib-loxone/master/tutorial-german/node-red-manage-palette-search.png)
+![node-red palette manager search](https://raw.githubusercontent.com/codmpm/node-red-contrib-loxone/master/wiki-images/node-red-manage-palette-search.png)
 
 Durch Klick auf `install` wird der gewünschte Node installiert und ist ab diesem Zeitpunkt
 in der "Palette" (links) verfügbar.
@@ -251,7 +251,7 @@ in der "Palette" (links) verfügbar.
 ### node-red-dashboard
 `node-red-dashboard` installiert man auf genau dem gleichen Weg:
 
-![node-red palette manager dashboard](https://raw.githubusercontent.com/codmpm/node-red-contrib-loxone/master/tutorial-german/node-red-manage-palette-dashboard.png)
+![node-red palette manager dashboard](https://raw.githubusercontent.com/codmpm/node-red-contrib-loxone/master/wiki-images/node-red-manage-palette-dashboard.png)
 
 Nach der Installation ist dann das "Dashboard" unter `http://raspberrypi.fritz.box:1880/ui/` 
 verfügbar. Natürlich ist dort noch nicht viel zu sehen, da ihr ja noch keine Nodes für 
