@@ -219,7 +219,7 @@ Also Beispielsweise unter `http://raspberrypi.fritz.box:1880`.
 
 ![node-red webinterface](https://raw.githubusercontent.com/codmpm/node-red-contrib-loxone/master/wiki-images/node-red-webif-fresh.png)
 
-Um Node-Red zu stoppen, drückt einfach `STRG-C` und der Prozess wird beendet.
+Um Node-Red zu stoppen, drückt einfach `STRG-C` im Konsolenfenster und der Prozess wird beendet.
 
 __Achtung:__ Um beim nächsten Reboot Node-Red automatisch zu starten, muss es als Systemdienst installiert werden. 
 Dies geschieht mit 
