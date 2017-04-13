@@ -16,7 +16,7 @@
 * [Conclusion](#conclusion)
 * [License/Credits](#license--credits)
 
---
+---
 
 Das vermehrt die Frage aufkam, wie man denn mit node-red starten kann, versuche ich mal den 
 üblichen weg - die Installation auf einem Raspberry Pi - zu erklären. Die Wahl fiel auf den
