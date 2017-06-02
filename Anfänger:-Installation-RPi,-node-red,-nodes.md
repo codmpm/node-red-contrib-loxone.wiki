@@ -150,7 +150,7 @@ empfiehlt sich nicht als dieser Benutzer zu arbeiten, da einfach durch Unwissenh
 am System beschädigt werden könnte.
 
 Um also trotzdem Dinge mit Administratorrechten ausführen zu können, gibt es das Kommando 
-`sudo` - SUper User DO. Der Benutzer `pi` ist bereits für die sudo-Berechtigung freigeschaltet.
+`sudo` - [substitute user, do](https://de.wikipedia.org/wiki/Sudo) . Der Benutzer `pi` ist bereits für die sudo-Berechtigung freigeschaltet.
 
 Normalerweise muss für diesen Vorgang das eigene Passwort zur Legitimation eingegeben werden, 
 auf dem Pi ist dies, für die Bequemlichkeit, deaktiviert.
