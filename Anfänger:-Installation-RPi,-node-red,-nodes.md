@@ -314,4 +314,4 @@ mit Linux und mit der Installation von Node-Red nehmen.
 Feedback und Anregungen gerne an mich.
 
 ## License / Credits
-CC-BY-SA 2017 by patrik.mayer@codm.de, https://www.codm.de
+CC-BY-SA 2017 by patrik.mayer@codm.de, https://www.codm.de, https://allgeek.de
