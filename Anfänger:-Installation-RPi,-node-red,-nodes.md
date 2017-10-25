@@ -63,7 +63,7 @@ und wird noch durch Etcher verifiziert.
 Super - ihr habt soeben ein Linux-Image auf eine SD-Karte geflasht!
 
 Bevor ihr die SD-Karte auf dem Leser nehmt, öffnet das Laufwerk `BOOT` und legt dort eine leere 
-Datei namens `shh` (ohne Erweiterung) an. Eventuell müsst ihr die SD-Karte ein mal ziehen und wieder 
+Datei namens `ssh` (ohne Erweiterung) an. Eventuell müsst ihr die SD-Karte ein mal ziehen und wieder 
 einstecken, damit euch das Laufwerk angezeigt wird. 
 
 Da wir uns für Raspbian ohne Desktop entschieden haben, müssen wir ja irgendwie zum Konfigurieren 
