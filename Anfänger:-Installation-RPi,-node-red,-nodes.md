@@ -1,5 +1,5 @@
 
-> Behandelt die Installation von Raspbian Strech Lite
+> Behandelt die Installation von Raspbian Buster Lite
 
 * [Einleitung](#einleitung)
 * [Installation](#installation)
@@ -44,10 +44,10 @@ Natürlich geht auch der [Win32DiskImager](https://sourceforge.net/projects/win3
 Zuerst lädt man also balenaEtcher von https://www.balena.io/etcher/ herunter und installiert diesen.
 
 Als Betriebssystem entscheiden wir uns für das offizielle Raspbian-Linux von https://www.raspberrypi.org/downloads/raspbian/.
-Da wir keine Desktop-Umgebung benötigen, ladet bitte das dort angeboten `Raspbian Stretch Lite` herunter. Nach
+Da wir keine Desktop-Umgebung benötigen, ladet bitte das dort angeboten `Raspbian Buster Lite` herunter. Nach
 dem Entpacken erhaltet ihr eine `img`-Datei.
 
-Startet nun Etcher und wählt als "Laufwerk" euren SD-Kartenleser mit eingesteckter SD-Karte (mind. 4GB), sowie `<datum>-raspbian-stretch-lite.img` als "Image":
+Startet nun Etcher und wählt als "Laufwerk" euren SD-Kartenleser mit eingesteckter SD-Karte (mind. 4GB), sowie `<datum>-raspbian-buster-lite.img` als "Image":
 
 ![Etcher Raspbian](https://raw.githubusercontent.com/codmpm/node-red-contrib-loxone/master/wiki-images/etcher-raspbian-install.png)
 
